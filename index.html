@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tour De Code - CSAU</title>
+<link rel="icon" type="image/png" href="./csau.jpg">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;width:100%}
+html{overflow:hidden}
+body{
+  min-height:100vh;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#080010;
+  background-image:
+    radial-gradient(ellipse 90% 60% at 50% -10%, #2d0a5e 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 90% 90%, #1a0040 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 10% 80%, #150035 0%, transparent 60%);
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  overflow:hidden;
+}
+body::before{
+  content:'';
+  position:absolute;
+  width:700px;height:700px;
+  background:radial-gradient(circle, rgba(120,40,220,0.12) 0%, transparent 70%);
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  animation:pulse 5s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes pulse{
+  0%,100%{transform:translate(-50%,-50%) scale(1);opacity:0.7}
+  50%{transform:translate(-50%,-50%) scale(1.2);opacity:1}
+}
+.container{
+  position:relative;
+  text-align:center;
+  padding:2rem clamp(1rem,4vw,2rem);
+  max-width:min(800px,100%);
+  width:100%;
+  z-index:1;
+}
+.org{
+  font-size:clamp(0.85rem,1.35vw,1.05rem);
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:rgba(210,190,255,0.78);
+  margin-bottom:0.6rem;
+}
+h1{
+  /* Fit full "TOUR-DE-CODE" on one line: cap size from viewport width */
+  font-size:clamp(1.75rem,min(6rem,calc((100vw - 2.5rem) / 9.2)),6rem);
+  font-weight:900;
+  line-height:1.05;
+  letter-spacing:-0.02em;
+  padding-inline:0.08em;
+  background:linear-gradient(135deg,#fff 20%,#c084fc 60%,#a855f7 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  margin-bottom:0.7rem;
+}
+.tagline{
+  font-size:clamp(0.75rem,2vw,1rem);
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:rgba(210,190,255,0.6);
+  margin-bottom:2rem;
+}
+.pills{
+  display:flex;
+  justify-content:center;
+  gap:0.75rem;
+  flex-wrap:wrap;
+  margin-bottom:2.5rem;
+}
+.pill{
+  display:flex;
+  align-items:center;
+  gap:0.4rem;
+  padding:0.5rem 1.1rem;
+  border-radius:100px;
+  border:1px solid rgba(168,85,247,0.3);
+  background:rgba(168,85,247,0.08);
+  font-size:clamp(0.8rem,1.8vw,0.95rem);
+  font-weight:600;
+  color:#e9d5ff;
+}
+.btn{
+  display:inline-block;
+  padding:1.15rem 4rem;
+  font-size:clamp(1rem,2.2vw,1.3rem);
+  font-weight:800;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  text-decoration:none;
+  color:#fff;
+  background:linear-gradient(135deg,#7c3aed,#a855f7);
+  border:none;
+  border-radius:100px;
+  cursor:pointer;
+  transition:transform 0.2s ease,box-shadow 0.2s ease,background 0.2s ease;
+  position:relative;
+}
+.btn::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg,rgba(255,255,255,0.18),transparent);
+  border-radius:inherit;
+}
+.btn:hover{
+  transform:scale(1.06);
+  box-shadow:0 0 40px rgba(168,85,247,0.75),0 0 90px rgba(168,85,247,0.3);
+  background:linear-gradient(135deg,#8b5cf6,#c084fc);
+}
+.btn:active{transform:scale(0.97)}
+.footer{
+  margin-top:2rem;
+  font-size:clamp(0.82rem,1.4vw,1rem);
+  letter-spacing:0.14em;
+  color:rgba(220,200,255,0.88);
+  text-transform:uppercase;
+}
+@media(max-width:480px){
+  .btn{padding:1rem 2.8rem}
+  .pills{gap:0.5rem}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <p class="org">Computer Society of Anna University &nbsp;·&nbsp; CSAU</p>
+  <h1>TOUR&#8209;DE&#8209;CODE</h1>
+  <p class="tagline">10 Hours &nbsp;·&nbsp; 7 Data Structures &nbsp;·&nbsp; One Ultimate Code Battle</p>
+  <div class="pills">
+    <div class="pill">🏆 Prize Pool: 5K</div>
+    <div class="pill">📅 April 4</div>
+    <div class="pill">📍 RCC</div>
+  </div>
+  <a class="btn" href="https://www.csau.in" target="_blank" rel="noopener">Contest Link</a>
+  <p class="footer">Think Fast &nbsp;·&nbsp; Code Smart &nbsp;·&nbsp; Survive the Cases</p>
+</div>
+</body>
+</html>
